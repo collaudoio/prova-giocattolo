@@ -1,6 +1,1 @@
-{
-  "tipo": "correzione",
-  "prova": { "file": ["test/media.test.ts"] },
-  "valore": { "importo": 100, "valuta": "EUR" },
-  "scadenza": "2026-10-25"
-}
+{"tipo":"correzione","prova":{"file":["test/media.test.ts"]},"valore":{"importo":100,"valuta":"EUR"},"scadenza":"2026-12-21"}
